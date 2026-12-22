@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Q1 - Post action attribute</title>
+</head>
+
+<body>
+    <header>
+        <h1>Post action attribute</h1>
+    </header>
+    <main>
+        <section>
+            <h2>http://localhost:3002/send/</h2>
+            <p>This form will not work on GitHub Pages. "localhost" always means the computer of the person viewing the
+                page, not a server on the internet. A visitor to the GitHub Pages site will not have a server running on
+                port 3002 of their own machine, so the post has nowhere to go. GitHub Pages only hosts static files and
+                cannot run a server to receive the post itself. The address is also plain http, so posting to it from an
+                https GitHub Pages site is insecure mixed content that the browser warns about or blocks.</p>
+        </section>
+        <section>
+            <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+            <p>This form can work on GitHub Pages. The action points to a public https server hosted on Heroku, so any
+                visitor's browser can reach it, and it is secure like the GitHub Pages site. The static page only shows the
+                form and the separate Heroku server handles the post. It only works while that Heroku app is
+                deployed and running.</p>
+        </section>
+    </main>
+    <footer>
+        <p>UX220 Final - Question 1</p>
+    </footer>
+</body>
+
+</html>
